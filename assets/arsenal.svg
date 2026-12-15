@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" role="img" aria-label="Bold Tactical Arsenal: Programming Languages and Systems">
+  <rect width="900" height="300" rx="10" fill="#060b14"/>
+
+  <!-- Section Header -->
+  <text x="20" y="29" fill="#38bdf8" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="2">HARDPOINT LOADOUT // CORE LANGUAGES &amp; DOMAINS</text>
+  <text x="880" y="29" fill="#64748b" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700" text-anchor="end">8 ACTIVE SLOTS</text>
+
+  <!-- Row 1 -->
+  <!-- Card 1: PYTHON -->
+  <g transform="translate(20, 46)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#3b82f6"/>
+    <text x="18" y="22" fill="#93c5fd" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-01 // PRIMARY</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="1.5">PYTHON</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">AI &#8226; ML &#8226; Flight Sim &#8226; CLI</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="152" height="7" rx="2" fill="#3b82f6"/>
+  </g>
+
+  <!-- Card 2: TYPESCRIPT -->
+  <g transform="translate(238, 46)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#0ea5e9" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#0ea5e9"/>
+    <text x="18" y="22" fill="#7dd3fc" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-02 // FRONTEND</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="1">TYPESCRIPT</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Vite &#8226; Canvas &#8226; Typed Apps</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="142" height="7" rx="2" fill="#0ea5e9"/>
+  </g>
+
+  <!-- Card 3: JAVASCRIPT -->
+  <g transform="translate(456, 46)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#eab308" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#eab308"/>
+    <text x="18" y="22" fill="#fde047" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-03 // WEB CORE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="1">JAVASCRIPT</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Web Apps &#8226; MediaPipe &#8226; APIs</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="148" height="7" rx="2" fill="#eab308"/>
+  </g>
+
+  <!-- Card 4: HTML / CSS -->
+  <g transform="translate(674, 46)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#f97316" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#f97316"/>
+    <text x="18" y="22" fill="#fdba74" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-04 // INTERFACE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="1">HTML / CSS</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Canvas &#8226; 3D Visuals &#8226; PWA</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="144" height="7" rx="2" fill="#f97316"/>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Card 5: KOTLIN -->
+  <g transform="translate(20, 170)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#a855f7" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#a855f7"/>
+    <text x="18" y="22" fill="#d8b4fe" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-05 // MOBILE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="1.5">KOTLIN</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Android WebView &#8226; Native TTS</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="112" height="7" rx="2" fill="#a855f7"/>
+  </g>
+
+  <!-- Card 6: AI & ML -->
+  <g transform="translate(238, 170)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#10b981" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#10b981"/>
+    <text x="18" y="22" fill="#6ee7b7" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-06 // INTELLIGENCE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="1.5">AI &amp; ML</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Pose Estimation &#8226; Agents</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="146" height="7" rx="2" fill="#10b981"/>
+  </g>
+
+  <!-- Card 7: IOT / CLI -->
+  <g transform="translate(456, 170)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#06b6d4" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#06b6d4"/>
+    <text x="18" y="22" fill="#67e8f9" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-07 // HARDWARE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="1.5">IOT / CLI</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Sensors &#8226; PowerShell &#8226; Git</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="128" height="7" rx="2" fill="#06b6d4"/>
+  </g>
+
+  <!-- Card 8: AVIATION -->
+  <g transform="translate(674, 170)">
+    <polygon points="0,0 194,0 206,12 206,110 0,110" fill="#0d172a" stroke="#ef4444" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="110" fill="#ef4444"/>
+    <text x="18" y="22" fill="#fca5a5" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">HP-08 // AEROSPACE</text>
+    <text x="18" y="54" fill="#ffffff" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="1">AVIATION</text>
+    <text x="18" y="76" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Flight Sim &#8226; HUD Telemetry</text>
+    <rect x="18" y="90" width="168" height="7" rx="2" fill="#1e293b"/>
+    <rect x="18" y="90" width="150" height="7" rx="2" fill="#ef4444"/>
+  </g>
+</svg>

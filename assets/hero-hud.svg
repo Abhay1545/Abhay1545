@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="100%" role="img" aria-label="Abhay1545 Aviation and AI HUD Banner">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#071826"/>
+    </linearGradient>
+    <linearGradient id="jetExhaust" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="hudGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style><![CDATA[
+    @keyframes scanSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes blinkDot {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    .hud-arm {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: scanSpin 5s linear infinite;
+    }
+    .blink-live {
+      animation: blinkDot 1.4s steps(1, end) infinite;
+    }
+  ]]></style>
+
+  <rect width="900" height="215" rx="10" fill="url(#skyBg)"/>
+  <rect width="900" height="215" rx="10" fill="url(#hudGrid)"/>
+
+  <!-- Outer HUD Corner Brackets -->
+  <path d="M16 36 L16 16 L46 16 M854 16 L884 16 L884 36 M16 179 L16 199 L46 199 M854 199 L884 199 L884 179" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <!-- Compass Heading Tape -->
+  <line x1="160" y1="28" x2="740" y2="28" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="210" y="22" fill="#64748b" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">270&#176;</text>
+  <text x="330" y="22" fill="#64748b" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">300&#176;</text>
+  <text x="450" y="22" fill="#38bdf8" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="800" text-anchor="middle">&#9660; 000&#176; HDG</text>
+  <text x="565" y="22" fill="#64748b" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">030&#176;</text>
+  <text x="680" y="22" fill="#64748b" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">060&#176;</text>
+
+  <!-- Right-side Cockpit Telemetry Scope -->
+  <g transform="translate(790, 108)">
+    <circle r="56" fill="#071322" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle r="38" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1"/>
+    <circle r="20" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1"/>
+    <line x1="-56" y1="0" x2="56" y2="0" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1"/>
+    <line x1="0" y1="-56" x2="0" y2="56" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1"/>
+    <g class="hud-arm">
+      <path d="M0,0 L0,-54 A54,54 0 0,1 38,-38 Z" fill="#22d3ee" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="-54" stroke="#22d3ee" stroke-width="2"/>
+    </g>
+    <circle cx="22" cy="-18" r="3" fill="#22c55e" class="blink-live"/>
+    <circle cx="-26" cy="16" r="3" fill="#f59e0b"/>
+    <text x="0" y="75" fill="#38bdf8" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700" text-anchor="middle">HUD // ACTIVE</text>
+  </g>
+
+  <!-- Hero Typography -->
+  <text x="46" y="68" fill="#38bdf8" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="2">CALLSIGN // ABHAY1545</text>
+  <text x="44" y="118" fill="#f8fafc" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="44" font-weight="900" letter-spacing="3">ABHAY</text>
+  <text x="46" y="148" fill="#94a3b8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">
+    AVIATION SYSTEMS  <tspan fill="#38bdf8">&#8226;</tspan>  AI &amp; ML  <tspan fill="#38bdf8">&#8226;</tspan>  IOT  <tspan fill="#38bdf8">&#8226;</tspan>  PYTHON &amp; WEB
+  </text>
+
+  <!-- Status Pill -->
+  <rect x="46" y="166" width="236" height="26" rx="4" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <circle cx="62" cy="179" r="4.5" fill="#22c55e" class="blink-live"/>
+  <text x="74" y="183" fill="#e2e8f0" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">SORTIE ACTIVE // BUILDING</text>
+
+  <!-- Animated Tiny Fighter Jet Patrol -->
+  <g>
+    <rect x="-120" y="45" width="110" height="3" fill="url(#jetExhaust)"/>
+    <g transform="translate(0, 46)">
+      <polygon points="18,0 2,-4 -8,-16 -12,-16 -6,-5 -18,-5 -22,-10 -25,-10 -22,0 -25,10 -22,10 -18,5 -6,5 -12,16 -8,16 2,4" fill="#f8fafc" stroke="#38bdf8" stroke-width="1.2"/>
+      <polygon points="10,0 2,-2 2,2" fill="#38bdf8"/>
+    </g>
+    <animateMotion dur="7s" repeatCount="indefinite" path="M -60,6 Q 320,-12 735,6"/>
+  </g>
+</svg>
